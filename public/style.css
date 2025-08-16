@@ -1,0 +1,19 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background: #f0f0f0;
+}
+input, button {
+  margin: 5px;
+  padding: 8px;
+}
+#chatBox {
+  border: 1px solid #ccc;
+  height: 200px;
+  overflow-y: scroll;
+  margin-top: 10px;
+  background: #fff;
+}
+#usersOnline {
+  margin-top: 20px;
+}

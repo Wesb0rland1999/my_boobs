@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Movie Night 🎬</h2>
+  <input type="text" id="username" placeholder="Username">
+  <br>
+  <button onclick="login('user')">Enter as User</button>
+  <button onclick="login('admin')">Enter as Admin</button>
+  <input type="password" id="adminPass" placeholder="Admin Password">
+  <script>
+    function login(role) {
+      const user = document.getElementById('username').value;
+      const pass = document.getElementById('adminPass').value;
+      if (!user) return alert('Enter username');
+      if (role === 'admin' && pass !== 'mmdjr1999') return alert('Wrong password');
+      localStorage.setItem('role', role);
+      localStorage.setItem('username', user);
+      window.location.href = '/room';
+    }
+  </script>
+</body>
+</html>

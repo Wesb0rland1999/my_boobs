@@ -1,0 +1,15 @@
+{
+  "name": "movie-night",
+  "version": "1.0.0",
+  "description": "A simple site for watching videos together with chat and admin control",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "author": "mmd",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2"
+  }
+}

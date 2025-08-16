@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Room</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>🎥 Movie Room</h2>
+  <div id="adminPanel" style="display:none;">
+    <input type="text" id="videoLink" placeholder="Video URL">
+    <button onclick="sendVideo()">Start Video</button>
+  </div>
+  <div id="countdown"></div>
+  <video id="player" controls width="600" style="display:none;"></video>
+
+  <div id="chatSection">
+    <div id="chatBox"></div>
+    <input type="text" id="msg" placeholder="Type message">
+    <button onclick="sendMsg()">Send</button>
+  </div>
+
+  <div id="usersOnline">
+    <h4>Online Users:</h4>
+    <ul id="userList"></ul>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
